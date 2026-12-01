@@ -1,6 +1,6 @@
 <!-- banner -->
 <p align="center">
-  <img src="./banner/Modern Full-Stack Developer Banner.png" alt="Ifti-dev Banner" width="100%">
+  <img src="./banner/Iftidev Full-Stack Developer Banner.png" alt="Ifti-dev Banner" width="100%">
 </p>
 
 <!--- title --->
