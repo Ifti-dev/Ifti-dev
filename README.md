@@ -19,6 +19,7 @@
 - 🌐 **Explore My Portfolio** & projects right here on my GitHub!
 - 📝 **I regularly create** technical videos and content sharing my software engineering journey.
 - 📫 **Feel free to reach me out** via LinkedIn or connect on email.
+- 📧 contact.iftidev@gmail.com
 
 ### 🌐 FOLLOW ME ON SOCIALS:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iftidev/) 
